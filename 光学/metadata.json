@@ -1,0 +1,15 @@
+{
+  "name": "光学",
+  "created_at": "2026-11-10 22:46:24",
+  "description": "Knowledge base: 光学",
+  "version": "1.0",
+  "rag_provider": "llamaindex",
+  "needs_reindex": false,
+  "last_updated": "2026-11-16T09:13:55.723173",
+  "last_indexed_at": "2026-11-16T09:13:55.723173",
+  "last_indexed_count": 1,
+  "last_indexed_action": "reindex",
+  "file_hashes": {
+    "光学（第五版）重排版.pdf": "2a3cc31ff387fb200398e9ef2a735201b647772fb6694d1c29b6597a8468a3ff"
+  }
+}

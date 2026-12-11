@@ -1,0 +1,53 @@
+{
+  "name": "大学物理",
+  "created_at": "2026-11-26 11:03:47",
+  "description": "Knowledge base: 大学物理",
+  "version": "1.0",
+  "rag_provider": "llamaindex",
+  "needs_reindex": false,
+  "last_updated": "2026-12-03 17:22:24",
+  "last_indexed_at": "2026-12-03 17:22:24",
+  "last_indexed_count": 2,
+  "last_indexed_action": "upload",
+  "file_hashes": {
+    "第01周_1 磁场与实物相互作用.pdf": "03d70b39fab0264612c15a0eb65cac66c40d03b68fbe9b580ddf9e4d8cd1e3cc",
+    "第01周_1 磁场与实物相互作用f.pdf": "f052fd19f03ddc2e158a885d60f6c4ab901e175a8a4fe2bbed6c43d72406ffbe",
+    "第01周_2 磁场与实物相互作用&磁介质.pdf": "a90c5abd31f0206f5940740b56abfea5a4eb9e5431ec37785b3362bcf9ea0939",
+    "第02周_1 感应电动势.pdf": "fd01f15e678ad98484f1cf8704f583808d3c7fcdc45633e0957f9ba18e6a8a50",
+    "第02周_1 铁磁质.pdf": "4282413362115135bd24591d0babcee5c4e57c42a689e90eb180d5b5e49ea163",
+    "第02周_2 法拉第电磁感应定律.pdf": "e511280d1196cd112e17a2c7420b8094aa788ef22eb612cef235f9461433cbbe",
+    "第04周_1 RL暂态电路+磁场能量.pdf": "89b71b10f5eee72ba132161cb0153a5c6025dd8e3b7d9bedd1bf405ce7152842",
+    "第04周_2 麦克斯韦方程组.pdf": "5814a44ffdea66599f43728d649099e8cd77508f10db3f5cfd173759300690ee",
+    "第05周1_振动与波动.pdf": "e53a5b522b04ba1908a90af8c3cb47ee3e8e6832d454f1c167cad5d3d3133512",
+    "第06周_2 振动合成分解.pdf": "0461e76b0dae0b6ac050c320d709a943df2d244f5649d447ef432b826aeb078e",
+    "第07周1_ 阻尼振动&受迫振动&机械波.pdf": "c75c0cdd6e0226489b100dab4ff8ece728f77f8b993d3bd9b1395ad8a87e6d43",
+    "第07周2_波的能量&波的干涉衍射.pdf": "12b215bb7eb8c154d0ac5b530c6db279bf7f51eae282304b1ce121bbdb0d1c1a",
+    "第08周_ 驻波&多普勒效应.pdf": "02288b4692c55af529b625676b628f63caebd36469782a1b66817c890c77cf68",
+    "第09周1_电磁振荡与电磁波.pdf": "2d9c8e331555862ac2fa6fdecba91f4ff471d6124c59ad4d7b8584dbad45a6f1",
+    "第09周2_光波&分波振面干涉.pdf": "6d2c5ef332dc7f8bc9b79e6829cc9d026a368d504efab122a3e3ed703ae92843",
+    "第10周1 分振幅干涉.pdf": "44112fe61072be70c59e8edfae1529468a53b2818e02f511dcb2bb4d5f1e2332",
+    "第10周2 分振幅干涉&光波的衍射.pdf": "495d36bf4d97951572774fe3f096be896d525303548eaf3922c36ba6dbead985",
+    "第11周1 单缝夫琅禾费衍射.pdf": "d1de4be64eb77972df01994f5503809ed908d2a3d0d89fe133464978b820192a",
+    "第11周2 双缝衍射&光栅衍射.pdf": "b4b9747398e807756a01c740a1851d7882574d9027c0a8ef813b7e017e43290d",
+    "第12周1 光栅色散&X射线衍射&光的偏振.pdf": "3862c6c8eeb95813a084ca585ff53e57ac814bbfb0ce4a16256553da325f6c4a",
+    "第12周2 光的偏振&光的双折射现象.pdf": "ac5b113f7c8c8821f9b46ce6328cbc6299ad3c5a544afe07b3a08dadbdb6801e",
+    "第13周1 偏振光的干涉&早期量子论.pdf": "981709bfebc2a947df8bb4e0b257c47bd096a2f0d92f88907757c44a9343f8d8",
+    "第3周_2 自感与互感.pdf": "b5f900c98dc733e9bbc893723ae91e3fce33d11c6d9956d99b2e23e2f4d168a8",
+    "第13周2 康普顿散射&玻尔量子理论&德布罗意波.pdf": "c96372f0de3b344adb6abc4846c2047bda6245252d3bbd8a560d891ca5d7d44a",
+    "第14周1 微观粒子波函数&不确定关系.pdf": "cd6a9cd9ee562cda0ed9abab6f3c912ee97b2f1e4943984cee113be62ffbb85c"
+  },
+  "update_history": [
+    {
+      "timestamp": "2026-12-03 10:58:57",
+      "action": "incremental_add",
+      "count": 2,
+      "provider": "llamaindex"
+    },
+    {
+      "timestamp": "2026-12-03 17:22:24",
+      "action": "incremental_add",
+      "count": 2,
+      "provider": "llamaindex"
+    }
+  ]
+}
