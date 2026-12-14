@@ -5,9 +5,9 @@
   "version": "1.0",
   "rag_provider": "llamaindex",
   "needs_reindex": false,
-  "last_updated": "2026-11-30T19:43:30.008622",
-  "last_indexed_at": "2026-11-30T19:43:30.008622",
-  "last_indexed_count": 10,
+  "last_updated": "2026-12-14T13:27:23.780650",
+  "last_indexed_at": "2026-12-14T13:27:23.780650",
+  "last_indexed_count": 14,
   "last_indexed_action": "reindex",
   "file_hashes": {
     "波动方程齐次化原理.pdf": "36b77cd05d2dc558159a5b394bfffca114df438de7d40e2ac945056becdc4e70",
@@ -19,6 +19,10 @@
     "第 2 章 2.5具有非齐次边界条件的问题.pdf": "aec6fc439b6ea407cc0baaf7ce08f0bf1c1090e0306b8c9f70458a56f374c9bf",
     "第 2 章 2.6固有值和固有函数.pdf": "ab292be3d99bb26e262ca9064c2799f4cef9f3e2c8c3b8211882a73d48905e4c",
     "第 3 章 3.1达朗贝尔.pdf": "246a333c540b1f79d09470b40e5c05d6940b50404bb3bddec68d9601fe1a710d",
-    "第 3 章 3.2高维波动方程的初值问题.pdf": "3287ed42317cebd37503410a47dbb07054c01b6f5d09c1f1f3ea1edfc88f9518"
+    "第 3 章 3.2高维波动方程的初值问题.pdf": "3287ed42317cebd37503410a47dbb07054c01b6f5d09c1f1f3ea1edfc88f9518",
+    "第 3 章 3.3 积分变换法(1).pdf": "f9256ed85099a9416e42aae9c4224b443872ce7307e6b0b37996d9204763301c",
+    "第 4 章 4.1格林公式及其应用.pdf": "6b9a7471fba2059863b6272013cec39a2d83d4bf2bc6d65461584d7f2605bd56",
+    "第 4 章 4.2 格林函数.pdf": "b4179ad42a797fe3871f4f079d46515aebcf0694e94b0adfe59233975e43dadd",
+    "第 4 章 4.3-4.4 格林函数的应用;试探法,泊松方程求解.pdf": "c7027432941f20e1efde1558afb229b8b0ac02851a61f3aa9017835ec34f517b"
   }
 }
